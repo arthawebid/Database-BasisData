@@ -1,7 +1,7 @@
 /*
 SQLyog Ultimate v12.5.1 (64 bit)
 MySQL - 10.4.27-MariaDB : Database - penjualanproduk
-Download: https://tinyurl.com/database-i
+Download: https://tinyurl.com/lat-per9-i
 *********************************************************************
 */
 
@@ -40,6 +40,7 @@ FROM
 --    maka kolom tabel kanan akan di isi nilai NULL
 -- 3. RIGHT JOIN / RIGHT OUTER JOIN
 --    kenalikan dari LEFT JOIN
+-- -------------------------------------------------------------------------
 -- Latihan
 -- 1. Tampilkan kodepenjualan, tgl dan namakasir untuk semua transaksi penjualan
 -- 2. Tampilkan kodepenjualan, kodebarang, namabarang, jumlahbeli dan hargajual 
