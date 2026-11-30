@@ -1,6 +1,4 @@
 /*
-SQLyog Ultimate v12.5.1 (64 bit)
-MySQL - 10.4.27-MariaDB : Database - penjualanproduk
 Download: https://tinyurl.com/lat-per9-i
 *********************************************************************
 */
