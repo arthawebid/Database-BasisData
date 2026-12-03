@@ -838,7 +838,7 @@ insert  into `stokbarang`(`idbarang`,`namabarang`,`hargabarang`,`stok`,`deskrips
 /*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
------
+--
 --  1. Tampilkan idbarang, namabarang dan hargabarang yang berisikan kata 'sepatu'
 --  2. Tampilkan idinvoice, tgl, penerima dan tbayar yang nama penerimanya berasal dari Denpasar
 --  3. Tampilkan idinvoice dan kasir yang melayani pada transaksi penjualan antara pukul 09:00 hingga 13:00
